@@ -309,8 +309,8 @@ img { max-width: 100%; display: block; }
     overflow: hidden;
     cursor: default;
 }
-.bento-large { grid-column: span 2; grid-row: span 1; background: linear-gradient(135deg, var(--navy-2), var(--navy-3)); border-color: rgba(0,212,255,0.15); }
-.bento-wide { grid-column: span 2; background: linear-gradient(135deg, var(--navy-3), #102060); border-color: rgba(0,212,255,0.12); }
+.bento-large { grid-column: span 2; grid-row: span 1; background: var(--off-white);}
+.bento-wide { grid-column: span 2; background: var(--off-white); }
 .bento-large, .bento-wide { color: #fff; }
 .bento-large p, .bento-wide p { color: rgba(255,255,255,0.65); }
 .bento-large .bento-link, .bento-wide .bento-link { color: var(--cyan); }
