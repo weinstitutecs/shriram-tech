@@ -138,19 +138,22 @@
   </svg>
   India
 </li>
-                        <li>✉️ info@shriramtech.in</li>
-                        <li>🌐 shriramtechnologies.in</li>
+                        <li>✉️ info@shriramtechnos.com</li>
+                        <li>🌐 shriramtechnos.com</li>
                         <li>🕘 Mon–Sat, 9am–6pm </li>
                     </ul>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2024 Shriram Technologies — Automation & Robotics Solutions. All rights reserved.</p>
-            <p>Registered Partnership Firm | India</p>
+            <p>© <span id="footer-year"></span> Shriram Technologies — Automation & Robotics Solutions. All rights reserved.</p>
+           <!---- <p>Registered Partnership Firm | India</p>-->
         </div>
     </div>
 </footer>
+<script>
+  document.getElementById('footer-year').textContent = new Date().getFullYear();
+</script>
 
 <!-- ══ QUOTE MODAL ══════════════════════════════════════════════ -->
 <div id="quoteModal" class="qm-overlay" role="dialog" aria-modal="true" aria-label="Get a Quote">
