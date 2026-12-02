@@ -8,16 +8,28 @@ window.addEventListener('scroll', () => {
     navbar.classList.toggle('scrolled', window.scrollY > 40);
 });
 
-// ---- Hamburger ----
+// ---- Hamburger / Mobile Nav ----
 const hamburger = document.getElementById('hamburger');
-const navLinks = document.getElementById('navLinks');
+const mobileNav = document.getElementById('mobileNav');
+const navOverlay = document.getElementById('navOverlay');
+
 if (hamburger) {
-    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-    document.addEventListener('click', (e) => {
-        if (!navbar.contains(e.target)) navLinks.classList.remove('open');
+    function toggleMenu() {
+        hamburger.classList.toggle('open');
+        mobileNav.classList.toggle('open');
+        navOverlay.classList.toggle('open');
+    }
+    function closeMenu() {
+        hamburger.classList.remove('open');
+        mobileNav.classList.remove('open');
+        navOverlay.classList.remove('open');
+    }
+    hamburger.addEventListener('click', toggleMenu);
+    navOverlay.addEventListener('click', closeMenu);
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', closeMenu);
     });
 }
-
 // ---- Cursor glow ----
 const glow = document.getElementById('cursorGlow');
 if (glow) {
